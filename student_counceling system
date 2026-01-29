@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Counseling Record System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Counseling Record System</h1>
+
+        <!-- Student Details -->
+        <section class="card">
+            <h2>Student Details</h2>
+            <form id="studentForm">
+                <label>Name:</label>
+                <input type="text" id="studentName" required>
+
+                <label>Email:</label>
+                <input type="email" id="studentEmail" required>
+
+                <label>Course:</label>
+                <input type="text" id="studentCourse" required>
+
+                <button type="submit">Save Student Details</button>
+            </form>
+        </section>
+
+        <!-- Counselor Details -->
+        <section class="card">
+            <h2>Select Counselor</h2>
+
+            <select id="counselorSelect">
+                <option value="Dr. Anjali Sharma - Career Counselor">Dr. Anjali Sharma - Career Counselor</option>
+                <option value="Mr. Rajesh Kumar - Mental Health">Mr. Rajesh Kumar - Mental Health</option>
+                <option value="Ms. Priya Singh - Academic Advisor">Ms. Priya Singh - Academic Advisor</option>
+            </select>
+
+        </section>
+
+        <!-- Appointment -->
+        <section class="card">
+            <h2>Book Appointment</h2>
+            <form id="appointmentForm">
+                <label>Appointment Date:</label>
+                <input type="date" id="appointmentDate" required>
+
+                <label>Reason for Counseling:</label>
+                <textarea id="reason" required></textarea>
+
+                <button type="submit">Book Appointment</button>
+            </form>
+        </section>
+
+        <!-- Output -->
+        <section class="card">
+            <h2>Saved Appointment Record</h2>
+            <div id="output"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
